@@ -1,0 +1,6 @@
+{
+  "name": "MentraCare",
+  "description": "An interactive AI-led student wellness and reflection companion providing personalized growth insights and community peer circles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
